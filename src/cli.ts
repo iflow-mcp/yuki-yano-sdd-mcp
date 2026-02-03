@@ -1,4 +1,4 @@
-#!/usr/bin/env bun
+#!/usr/bin/env node
 import packageJson from '../package.json' with { type: 'json' }
 import { createServer } from './server.js'
 
